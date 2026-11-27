@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /
+
+# Demonstração comercial da CIFA Leme.
+# Depois da aprovação do cliente, libere o rastreamento:
+# User-agent: *
+# Allow: /
+# Sitemap: https://SEU-DOMINIO/sitemap.xml
